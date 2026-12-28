@@ -1,0 +1,262 @@
+{
+  "currency": "INR",
+  "upiId": "balajiincense@upi",
+  "googleFormEmbedUrl": "YOUR_GOOGLE_FORM_EMBED_URL_HERE",
+  "categories": [
+    {
+      "id": "bambooless",
+      "title": "Bambooless Incense",
+      "templeTheme": "Sanctum Aura",
+      "animation": "smoke",
+      "ratePerDoz": 1080,
+      "items": [
+        {
+          "id": "bb-kasturi",
+          "name": "Kasturi",
+          "image": "./images/bb-kasturi.jpg",
+          "stock": 40
+        },
+        {
+          "id": "bb-sandal",
+          "name": "Pure Sandal",
+          "image": "./images/bb-sandal.jpg",
+          "stock": 50
+        },
+        {
+          "id": "bb-rose",
+          "name": "Pure Rose",
+          "image": "./images/bb-rose.jpg",
+          "stock": 45
+        },
+        {
+          "id": "bb-lavender",
+          "name": "Pure Lavender",
+          "image": "./images/bb-lavender.jpg",
+          "stock": 35
+        },
+        {
+          "id": "bb-kewda",
+          "name": "Kewda",
+          "image": "./images/bb-kewda.jpg",
+          "stock": 30
+        }
+      ]
+    },
+    {
+      "id": "thick-dhoop",
+      "title": "Thick Dhoop",
+      "templeTheme": "Aarti Brass",
+      "animation": "ember",
+      "ratePerDoz": 1080,
+      "items": [
+        {
+          "id": "td-kasturi",
+          "name": "Kasturi",
+          "image": "./images/td-kasturi.jpg",
+          "stock": 32
+        },
+        {
+          "id": "td-bel-phool",
+          "name": "Bel Phool",
+          "image": "./images/td-bel-phool.jpg",
+          "stock": 40
+        },
+        {
+          "id": "td-kewda",
+          "name": "Kewda",
+          "image": "./images/td-kewda.jpg",
+          "stock": 28
+        },
+        {
+          "id": "td-arabian-rose",
+          "name": "Arabian Rose",
+          "image": "./images/td-arabian-rose.jpg",
+          "stock": 36
+        },
+        {
+          "id": "td-patchouli",
+          "name": "Imperial Patchouli",
+          "image": "./images/td-patchouli.jpg",
+          "stock": 25
+        }
+      ]
+    },
+    {
+      "id": "wet-dhoop",
+      "title": "Premium Wet Dhoop",
+      "templeTheme": "Ganga Resin",
+      "animation": "ripple",
+      "ratePerDoz": 1080,
+      "items": [
+        {
+          "id": "wd-kasturi",
+          "name": "Kasturi",
+          "image": "./images/wd-kasturi.jpg",
+          "stock": 44
+        },
+        {
+          "id": "wd-bel-phool",
+          "name": "Bel Phool",
+          "image": "./images/wd-bel-phool.jpg",
+          "stock": 38
+        },
+        {
+          "id": "wd-lavender",
+          "name": "Lavender",
+          "image": "./images/wd-lavender.jpg",
+          "stock": 42
+        },
+        {
+          "id": "wd-camphor",
+          "name": "Camphor",
+          "image": "./images/wd-camphor.jpg",
+          "stock": 55
+        },
+        {
+          "id": "wd-bindu",
+          "name": "Bindu",
+          "image": "./images/wd-bindu.jpg",
+          "stock": 30
+        },
+        {
+          "id": "wd-guggal",
+          "name": "Guggal",
+          "image": "./images/wd-guggal.jpg",
+          "stock": 48
+        },
+        {
+          "id": "wd-loban",
+          "name": "Loban",
+          "image": "./images/wd-loban.jpg",
+          "stock": 46
+        },
+        {
+          "id": "wd-3in1",
+          "name": "3 in 1",
+          "image": "./images/wd-3in1.jpg",
+          "stock": 35
+        },
+        {
+          "id": "wd-chandan",
+          "name": "Chandan",
+          "image": "./images/wd-chandan.jpg",
+          "stock": 60
+        },
+        {
+          "id": "wd-long-champ",
+          "name": "Long Champ",
+          "image": "./images/wd-long-champ.jpg",
+          "stock": 27
+        }
+      ]
+    },
+    {
+      "id": "mid-range-dhoop",
+      "title": "Mid Range Dhoop",
+      "templeTheme": "Mandir Courtyard",
+      "animation": "sweep",
+      "ratePerDoz": 480,
+      "items": [
+        {
+          "id": "mr-bel-phool",
+          "name": "Bel Phool",
+          "image": "./images/mr-bel-phool.jpg",
+          "stock": 52
+        },
+        {
+          "id": "mr-kesar-chandan",
+          "name": "Kesar Chandan",
+          "image": "./images/mr-kesar-chandan.jpg",
+          "stock": 60
+        },
+        {
+          "id": "mr-kasturi",
+          "name": "Kasturi",
+          "image": "./images/mr-kasturi.jpg",
+          "stock": 45
+        }
+      ]
+    },
+    {
+      "id": "agarbatti-70-mrp",
+      "title": "Agarbatti \u20b970 MRP (Collection)",
+      "templeTheme": "Pushpa Shringar",
+      "animation": "petals",
+      "ratePerDoz": 200,
+      "items": [
+        {
+          "id": "ag-rose",
+          "name": "Rose",
+          "image": "./images/ag-rose.jpg",
+          "stock": 70
+        },
+        {
+          "id": "ag-bela",
+          "name": "Bela",
+          "image": "./images/ag-bela.jpg",
+          "stock": 60
+        },
+        {
+          "id": "ag-sandal",
+          "name": "Sandal",
+          "image": "./images/ag-sandal.jpg",
+          "stock": 75
+        },
+        {
+          "id": "ag-kewda",
+          "name": "Kewda",
+          "image": "./images/ag-kewda.jpg",
+          "stock": 50
+        },
+        {
+          "id": "ag-fancy",
+          "name": "Fancy",
+          "image": "./images/ag-fancy.jpg",
+          "stock": 40
+        },
+        {
+          "id": "ag-mogra",
+          "name": "Mogra",
+          "image": "./images/ag-mogra.jpg",
+          "stock": 65
+        },
+        {
+          "id": "ag-lavender",
+          "name": "Lavender",
+          "image": "./images/ag-lavender.jpg",
+          "stock": 55
+        },
+        {
+          "id": "ag-firdous",
+          "name": "Firdous",
+          "image": "./images/ag-firdous.jpg",
+          "stock": 42
+        },
+        {
+          "id": "ag-rajnigandha",
+          "name": "Rajnigandha",
+          "image": "./images/ag-rajnigandha.jpg",
+          "stock": 48
+        },
+        {
+          "id": "ag-champa",
+          "name": "Champa",
+          "image": "./images/ag-champa.jpg",
+          "stock": 52
+        },
+        {
+          "id": "ag-kasturi",
+          "name": "Kasturi",
+          "image": "./images/ag-kasturi.jpg",
+          "stock": 58
+        },
+        {
+          "id": "ag-gugal",
+          "name": "Gugal",
+          "image": "./images/ag-gugal.jpg",
+          "stock": 54
+        }
+      ]
+    }
+  ]
+}
